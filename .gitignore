@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.sqlite
+*.db
+.venv/
+virtualenv/
+venv/
+instance/
+.flaskenv
+.DS_Store
+*.log
+/src/static/uploads/
+
+
